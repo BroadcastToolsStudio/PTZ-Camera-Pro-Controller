@@ -1,8 +1,8 @@
 {
-  "version": "4.3.1",
+  "version": "4.3.2",
   "releaseDate": "2026-12-16",
   "releaseUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest",
   "downloadUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe",
-  "sha256": "0F2218E5F18EAACA09E91B91B4805859E3CD255FBECC0BEB8EA33FD0D11E6E38",
-  "notes": "الإصدار الرسمي v4.3.1 Pro: شعار وأيقونة BroadcastToolsStudio الجديدة، تشديد حماية الكود وفحص سلامة الهوية، تنظيف عناوين IP الافتراضية، وإضافة رابط الدعم والآراء داخل قائمة Help."
+  "sha256": "E241A240F3598F244CB48AA5A6A1F214D3425998E8EF46564C24D8424D2F42EB",
+  "notes": "الإصدار الرسمي v4.3.2 Pro: محرك الذكاء الاصطناعي المحلي لضبط الألوان والإضاءة ومطابقة الكاميرات تلقائياً (AI Auto-Color)، لوحة ألوان ISP الكاملة (Red/Blue Tuning، حرارة اللون K، حساسية AWB، DRC، Gamma، B&W)، وتطوير التتبع التلقائي بحارس حدود المنبر الآمنة وسرعة وحجم التأطير."
 }

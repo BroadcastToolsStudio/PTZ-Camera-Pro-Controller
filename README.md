@@ -1,14 +1,14 @@
 <div align="center">
 
-# 🎥 PTZ Camera Pro Controller — v4.3.1 Pro
-### منظومة التحكم الاحترافي بـ 6 كاميرات PTZ وبث vMix المباشر
+# 🎥 PTZ Camera Pro Controller — v4.3.2 Pro
+### منظومة التحكم الاحترافي بـ 6 كاميرات PTZ وبث vMix المباشر + الذكاء الاصطناعي للألوان
 
-[![Download Latest Release](https://img.shields.io/badge/Download-v4.3.1%20Portable%20EXE-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)
+[![Download Latest Release](https://img.shields.io/badge/Download-v4.3.2%20Portable%20EXE-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/total?label=Downloads&color=22c55e&style=for-the-badge)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases)
 [![Official Website](https://img.shields.io/badge/Website-BroadcastToolsStudio-7c3aed?style=for-the-badge&logo=googlechrome)](https://broadcasttoolsstudio.github.io)
 [![User Manual](https://img.shields.io/badge/User%20Manual-دليل%20المستخدم%20المصوّر-0284c7?style=for-the-badge)](https://broadcasttoolsstudio.github.io/manual/UserManual_AR.html)
 
-**Windows 10 / 11 (64-bit) • Portable Single-File EXE (~650 KB) • VISCA over IP • ONVIF • RTSP • NDI • vMix API**
+**Windows 10 / 11 (64-bit) • Portable Single-File EXE (~720 KB) • AI Auto-Color • VISCA • ONVIF • RTSP • NDI • vMix**
 
 ---
 
@@ -21,14 +21,14 @@
 ## 📥 التحميل الرسمي (Official Download)
 
 - **تحميل ملف البرنامج المحمول (لا يحتاج تثبيت):**  
-  👉 **[اضغط هنا لتحميل PTZController_Portable.exe (الإصدار v4.3.1 Pro)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)**
+  👉 **[اضغط هنا لتحميل PTZController_Portable.exe (الإصدار v4.3.2 Pro)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)**
 - **الموقع الرسمي ودليل المستخدم المصوّر:**  
   👉 **[https://broadcasttoolsstudio.github.io](https://broadcasttoolsstudio.github.io)**
 
 ### 🔐 التحقق من سلامة الملف (SHA-256 Verification)
 ```text
-File:   PTZController_Portable.exe (v4.3.1 Pro)
-SHA256: 0F2218E5F18EAACA09E91B91B4805859E3CD255FBECC0BEB8EA33FD0D11E6E38
+File:   PTZController_Portable.exe (v4.3.2 Pro)
+SHA256: E241A240F3598F244CB48AA5A6A1F214D3425998E8EF46564C24D8424D2F42EB
 ```
 
 > **ملاحظة حول رسالة Windows SmartScreen عند التشغيل الأول:**  
@@ -44,7 +44,8 @@ SHA256: 0F2218E5F18EAACA09E91B91B4805859E3CD255FBECC0BEB8EA33FD0D11E6E38
   - **الشاشة السفلية:** عرض البث الرئيسي الحي من **vMix** عبر **`NDI`** أو **`RTSP`** أو وضع **`🔴 تلقائي (LIVE)`** بدون أي إعداد إضافي — مع إمكانية نقل الشاشات (`يمين / يسار / مدمج / نافذة منفصلة`).
 - **🔴🟢 ربط مباشر مع vMix ومؤشر الهواء (`Tally`):** إضاءة واضحة بالأحمر الفاقع (`LIVE`) والأخضر الفاقع (`PREVIEW`)، جلب أرقام مداخل vMix الحقيقية تلقائياً، وحماية تمنع تحريك الكاميرا أثناء وجودها على الهواء.
 - **⚡ إدارة 6 كاميرات + تشغيل/إطفاء الكل + ريستارت:** تبديل فوري بين 6 كاميرات، أزرار **`الكل ON / الكل OFF`** السريعة بالتوازي، إعادة تشغيل عن بُعد عبر ONVIF/VISCA، ومزامنة ساعة الكاميرات.
-- **🎯 التتبع التلقائي للشيخ (`AI Auto-Tracking`):** أزرار بألوان حالة حقيقية (`ON` أخضر / `OFF` أحمر)، وضع شخص واحد، تأطير تلقائي، وقفل/تبديل الهدف.
+- **🧠 الذكاء الاصطناعي للألوان ومطابقة الكاميرات (`AI Auto-Color & Match`):** تحليل محلي فوري للصورة (بدون إنترنت) لضبط الإضاءة وتوازن RGB والتباين والتشبع والـ DRC والـ 3D NR تلقائياً مع معاينة قبل/بعد ومطابقة ألوان الكاميرات معاً، مع لوحة ISP كاملة (`Red/Blue Tuning`، حرارة اللون K، حساسية `AWB`، `DRC`، `Gamma`، `B&W`، و`AE Brightness`).
+- **🎯 التتبع التلقائي المتطور للشيخ (`AI Auto-Tracking & Safe Zone`):** أزرار بألوان حالة حقيقية (`ON`/`OFF`)، ضبط سرعة وحجم التأطير، **حارس حدود المنبر الآمنة** (عودة تلقائية للمنبر إذا انحرف التتبع للجمهور)، قفل تغيير الهدف على `LIVE`، واستئناف التتبع على موقع 1.
 - **🎬 مسارات حركة سينمائية بسرعة ثابتة (`A → B → C`):** 6 مسارات مسجّلة لكل كاميرا مع محرر متطور وتكرار ذهاب وإياب (`Ping-Pong Loop`).
 - **⌨ اختصارات الكيبورد ويد التحكم Xbox/Joystick (بطريقة vMix):** مدير اختصارات كامل مع التقاط الزر التلقائي (`Find`)، قوالب مرئية تفاعلية للوحة المفاتيح ويد Xbox، واختصارات عامة تعمل حتى داخل vMix.
 - **🎨 ضبط وتوحيد ألوان 3G-SDI + تحكم كامل بأحجام كل قالب:** أزرار تكبير/تصغير وطيّ لكل بطاقة، فواصل سحب، وضع مصغّر فوق vMix، وتصدير/استيراد كامل للإعدادات (`JSON`).
