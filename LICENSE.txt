@@ -1,5 +1,5 @@
 PTZ Camera Pro Controller — Freeware End-User License Agreement (EULA)
-Copyright © 2026 BroadcastToolsStudio — Emad AlRamadhan. All rights reserved.
+Copyright © 2026 BroadcastToolsStudio. All rights reserved.
 
 1. GRANT OF LICENSE
    BroadcastToolsStudio grants you a free, non-exclusive, non-transferable license
@@ -11,7 +11,7 @@ Copyright © 2026 BroadcastToolsStudio — Emad AlRamadhan. All rights reserved.
    - Sell, rent, lease, or charge any fee for this software or any package containing it.
    - Decompile, reverse-engineer, disassemble, tamper with, or modify the executable binary.
    - Remove, alter, or obscure any copyright notices, trademarks, version info, or
-     author credits ("BroadcastToolsStudio" / "Emad AlRamadhan").
+     brand/author credits ("BroadcastToolsStudio").
    - Redistribute modified binaries or publish this software under another name or brand.
 
 3. OFFICIAL DISTRIBUTION
