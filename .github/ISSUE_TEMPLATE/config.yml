@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "💬 آراء وتجارب المستخدمين والأسئلة (Community Discussions)"
+    url: https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/discussions
+    about: "شاركنا رأيك وتجربتك مع البرنامج أو اطرح أسئلتك حول الإعداد والتشغيل"
+  - name: "📖 دليل المستخدم المصوّر (Online User Manual)"
+    url: https://broadcasttoolsstudio.github.io/manual/UserManual_AR.html
+    about: "تصفح الشرح المصوّر الكامل لجميع ميزات وخيارات البرنامج"
