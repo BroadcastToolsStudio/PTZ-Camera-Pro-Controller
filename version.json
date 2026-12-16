@@ -1,8 +1,8 @@
 {
-  "version": "4.3.0",
+  "version": "4.3.1",
   "releaseDate": "2026-12-16",
   "releaseUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest",
   "downloadUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe",
-  "sha256": "E37C802A49E949913787D5D552934836731CEF1F6B0A0662CBED959393C8E681",
-  "notes": "الإصدار الرسمي v4.3 Pro: البحث التلقائي Auto Detect عن الكاميرات والبورت، الشاشتان المباشرتان (كاميرا RTSP/NDI + بث vMix)، ألوان Tally، اختصارات vMix، وحماية الكود."
+  "sha256": "0F2218E5F18EAACA09E91B91B4805859E3CD255FBECC0BEB8EA33FD0D11E6E38",
+  "notes": "الإصدار الرسمي v4.3.1 Pro: شعار وأيقونة BroadcastToolsStudio الجديدة، تشديد حماية الكود وفحص سلامة الهوية، تنظيف عناوين IP الافتراضية، وإضافة رابط الدعم والآراء داخل قائمة Help."
 }
