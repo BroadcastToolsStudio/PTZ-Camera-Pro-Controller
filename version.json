@@ -1,8 +1,8 @@
 {
-  "version": "4.3.2",
-  "releaseDate": "2026-12-16",
+  "version": "4.3.3",
+  "releaseDate": "2026-12-18",
   "releaseUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest",
   "downloadUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe",
-  "sha256": "E241A240F3598F244CB48AA5A6A1F214D3425998E8EF46564C24D8424D2F42EB",
-  "notes": "الإصدار الرسمي v4.3.2 Pro: محرك الذكاء الاصطناعي المحلي لضبط الألوان والإضاءة ومطابقة الكاميرات تلقائياً (AI Auto-Color)، لوحة ألوان ISP الكاملة (Red/Blue Tuning، حرارة اللون K، حساسية AWB، DRC، Gamma، B&W)، وتطوير التتبع التلقائي بحارس حدود المنبر الآمنة وسرعة وحجم التأطير."
+  "sha256": "ED7A961BB564A7BBC927313566C660575114FD170FD6D0EC981A230933F77BD7",
+  "notes": "الإصدار الرسمي v4.3.3 Pro: شريط علوي منظّم ومؤشر Ping للشبكة، تحديث تلقائي صامت عند التشغيل، مزامنة لمبة Tally الفعلية (LED) على الكاميرات، صور مصغّرة واضحة مع التقاط/رفع صورة لكل موقع ومعاينة كبيرة عند التمرير، مطابقة ألوان AI آمنة بين الموديلات المختلفة، وإضافة 2D NR و LDC و Preset Freeze."
 }
