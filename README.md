@@ -3,6 +3,7 @@
 # 🎥 PTZ Camera Pro Controller — v4.3.3 Pro
 ### منظومة التحكم الاحترافي بـ 6 كاميرات PTZ وبث vMix المباشر + الذكاء الاصطناعي للألوان
 
+[![Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Get%20It%20Official-0067b8?style=for-the-badge&logo=windows)](https://apps.microsoft.com/detail/9NL0TXGS03F9)
 [![Download Latest Release](https://img.shields.io/badge/Download-v4.3.3%20Portable%20EXE-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/total?label=Downloads&color=22c55e&style=for-the-badge)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases)
 [![Official Website](https://img.shields.io/badge/Website-BroadcastToolsStudio-7c3aed?style=for-the-badge&logo=googlechrome)](https://broadcasttoolsstudio.github.io)
@@ -21,7 +22,9 @@
 
 ## 📥 التحميل الرسمي (Official Download)
 
-- **تحميل ملف البرنامج المحمول (لا يحتاج تثبيت):**  
+- **التثبيت الرسمي من Microsoft Store (موصى به — موقّع رقمياً بدون تحذيرات + تحديثات تلقائية):**  
+  👉 **[اضغط هنا للتحميل من Microsoft Store](https://apps.microsoft.com/detail/9NL0TXGS03F9)**
+- **تحميل ملف البرنامج المحمول (Portable — لا يحتاج تثبيت):**  
   👉 **[اضغط هنا لتحميل PTZController_Portable.exe (الإصدار v4.3.3 Pro)](https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest)**
 - **الموقع الرسمي ودليل المستخدم المصوّر:**  
   👉 **[https://broadcasttoolsstudio.github.io](https://broadcasttoolsstudio.github.io)**
