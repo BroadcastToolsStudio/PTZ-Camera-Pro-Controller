@@ -1,8 +1,9 @@
 {
-  "version": "4.3.3",
-  "releaseDate": "2026-12-18",
+  "version": "4.3.5",
+  "releaseDate": "2026-12-23",
   "releaseUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest",
+  "storeUrl": "https://apps.microsoft.com/detail/9NL0TXGS03F9",
   "downloadUrl": "https://github.com/BroadcastToolsStudio/PTZ-Camera-Pro-Controller/releases/latest/download/PTZController_Portable.exe",
-  "sha256": "ED7A961BB564A7BBC927313566C660575114FD170FD6D0EC981A230933F77BD7",
-  "notes": "الإصدار الرسمي v4.3.3 Pro: شريط علوي منظّم ومؤشر Ping للشبكة، تحديث تلقائي صامت عند التشغيل، مزامنة لمبة Tally الفعلية (LED) على الكاميرات، صور مصغّرة واضحة مع التقاط/رفع صورة لكل موقع ومعاينة كبيرة عند التمرير، مطابقة ألوان AI آمنة بين الموديلات المختلفة، وإضافة 2D NR و LDC و Preset Freeze."
+  "sha256": "8E97A838F0FFB6A392E6F9B95AD0E7D0D57EF4FB893E76D7512AA8862FD5DF03",
+  "notes": "الإصدار الرسمي v4.3.5 Pro: واجهة استوديو بث داكنة جديدة مع حلقة تحكم PTZ دائرية مضيئة وشريط زوم عمودي أنيق (Z+/Z-)، شريط تركيز موحد (AF/MF/One-Push)، بطاقات كاميرات بإطارات Tally مضيئة، نافذة استوديو الألوان الجديدة (4 تبويبات + افتراضي المصنع)، وبث RTSP TCP سريع (200ms) بمخزن مزدوج آمن واكتشاف تلقائي لمسار RTSP."
 }
